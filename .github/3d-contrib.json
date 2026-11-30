@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-turquoise.svg",
+  "backgroundColor": "#061A1C",
+  "foregroundColor": "#E6FFFB",
+  "strongColor": "#2DD4BF",
+  "weakColor": "#7FA9A6",
+  "radarColor": "#2DD4BF",
+  "growingAnimation": true,
+  "contribColors": ["#0B2629", "#0F766E", "#14B8A6", "#2DD4BF", "#0EA5E9"]
+}

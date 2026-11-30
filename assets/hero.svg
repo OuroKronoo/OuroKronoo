@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-label="Kim Ralfonzo Diwa: Full-Stack Web Developer, Systems Builder, BSIT"><title>Kim Ralfonzo Diwa: Full-Stack Web Developer, Systems Builder, BSIT</title><defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient>
+  <linearGradient id="gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".35" r=".6"><stop offset="0" stop-color="#2DD4BF" stop-opacity=".22"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient>
+  <filter id="blur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  <symbol id="cube" viewBox="-30 -34 60 68">
+    <polygon points="0,-30 26,-15 0,0 -26,-15" fill="#5EEAD4"/>
+    <polygon points="-26,-15 0,0 0,30 -26,15" fill="#2DD4BF" fill-opacity=".85"/>
+    <polygon points="26,-15 0,0 0,30 26,15" fill="#0EA5E9" fill-opacity=".85"/>
+    <polygon points="0,-30 26,-15 0,0 -26,-15" fill="none" stroke="#E6FFFB" stroke-opacity=".5"/>
+  </symbol>
+</defs><style>
+  text { font-family: 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-12px) } }
+  .pulse { animation: pulse 4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: .7 } }
+  @media (prefers-reduced-motion: reduce) { .float, .pulse { animation: none; } }
+</style>
+<rect width="1000" height="380" rx="20" fill="#061A1C"/>
+<rect width="1000" height="380" rx="20" fill="url(#glow)"/>
+<clipPath id="r"><rect width="1000" height="380" rx="20"/></clipPath>
+<g clip-path="url(#r)">
+  <g class="pulse" stroke="#2DD4BF" stroke-width="1"><line x1="0" y1="218.9" x2="1000" y2="218.9"/><line x1="0" y1="228.6" x2="1000" y2="228.6"/><line x1="0" y1="243.2" x2="1000" y2="243.2"/><line x1="0" y1="262.4" x2="1000" y2="262.4"/><line x1="0" y1="285.8" x2="1000" y2="285.8"/><line x1="0" y1="313.3" x2="1000" y2="313.3"/><line x1="0" y1="344.7" x2="1000" y2="344.7"/><line x1="0" y1="380.0" x2="1000" y2="380.0"/><line x1="500" y1="215" x2="-820" y2="380"/><line x1="500" y1="215" x2="-710" y2="380"/><line x1="500" y1="215" x2="-600" y2="380"/><line x1="500" y1="215" x2="-490" y2="380"/><line x1="500" y1="215" x2="-380" y2="380"/><line x1="500" y1="215" x2="-270" y2="380"/><line x1="500" y1="215" x2="-160" y2="380"/><line x1="500" y1="215" x2="-50" y2="380"/><line x1="500" y1="215" x2="60" y2="380"/><line x1="500" y1="215" x2="170" y2="380"/><line x1="500" y1="215" x2="280" y2="380"/><line x1="500" y1="215" x2="390" y2="380"/><line x1="500" y1="215" x2="500" y2="380"/><line x1="500" y1="215" x2="610" y2="380"/><line x1="500" y1="215" x2="720" y2="380"/><line x1="500" y1="215" x2="830" y2="380"/><line x1="500" y1="215" x2="940" y2="380"/><line x1="500" y1="215" x2="1050" y2="380"/><line x1="500" y1="215" x2="1160" y2="380"/><line x1="500" y1="215" x2="1270" y2="380"/><line x1="500" y1="215" x2="1380" y2="380"/><line x1="500" y1="215" x2="1490" y2="380"/><line x1="500" y1="215" x2="1600" y2="380"/><line x1="500" y1="215" x2="1710" y2="380"/><line x1="500" y1="215" x2="1820" y2="380"/></g>
+  <rect y="185" width="1000" height="60" fill="#061A1C" opacity=".9" filter="url(#blur)"/>
+  <g class="float" style="animation-delay:-0s"><use href="#cube" xlink:href="#cube" x="83.0" y="68.0" width="54" height="61.2" opacity=".9"/></g><g class="float" style="animation-delay:-1.5s"><use href="#cube" xlink:href="#cube" x="828.0" y="38.0" width="64" height="72.53333333333333" opacity=".9"/></g><g class="float" style="animation-delay:-3s"><use href="#cube" xlink:href="#cube" x="183.0" y="233.0" width="34" height="38.53333333333333" opacity=".9"/></g><g class="float" style="animation-delay:-2.2s"><use href="#cube" xlink:href="#cube" x="770.0" y="225.0" width="40" height="45.333333333333336" opacity=".9"/></g><g class="float" style="animation-delay:-4s"><use href="#cube" xlink:href="#cube" x="917.0" y="177.0" width="26" height="29.466666666666665" opacity=".9"/></g>
+</g>
+<text x="500" y="150" text-anchor="middle" font-size="58" font-weight="800" fill="url(#g)" filter="url(#blur)" opacity=".7">KIM RALFONZO DIWA</text>
+<text x="500" y="150" text-anchor="middle" font-size="58" font-weight="800" fill="url(#g)" letter-spacing="1">KIM RALFONZO DIWA</text>
+<clipPath id="type"><rect x="245" y="168" height="34" width="0">
+  <animate attributeName="width" values="0;510;510;0" keyTimes="0;.45;.85;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+<text x="245" y="192" font-size="20" fill="#E6FFFB" textLength="510" lengthAdjust="spacingAndGlyphs" clip-path="url(#type)">Full-Stack Web Developer  ·  Systems Builder  ·  BSIT</text>
+<rect x="245" y="172" width="3" height="26" fill="#2DD4BF">
+  <animate attributeName="x" values="245;759;759;245" keyTimes="0;.45;.85;1" dur="7s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+</rect>
+<text x="500" y="232" text-anchor="middle" font-size="14" fill="#7FA9A6" letter-spacing="4">IF YOU CAN SKETCH IT, I CAN SHIP IT</text></svg>
