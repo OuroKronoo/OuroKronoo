@@ -17,6 +17,7 @@ Freelance web developer since 2024, building full systems with databases, dashbo
 
 <a href="https://academy.claude.com/verify/3f85da4a9491c0a6107b69048bb32a29"><img src="assets/badges/ai-fluency-framework-foundations.png" width="300" alt="Claude Academy course completion badge: AI Fluency: Framework and Foundations"></a>
 <a href="https://academy.claude.com/verify/1686bc75be55e46fbfeb1c9f8e52c041"><img src="assets/badges/building-effective-human-agent-teams.png" width="300" alt="Claude Academy course completion badge: Building Effective Human-Agent Teams (beta)"></a>
+<a href="https://academy.claude.com/verify/4e0aee1a9b7deef72a315a27c0938ca3"><img src="assets/badges/ai-capabilities-and-limitations.png" width="300" alt="Claude Academy course completion badge: AI Capabilities and Limitations"></a>
 
 <sub>Click a badge to verify it on Claude Academy.</sub>
 
